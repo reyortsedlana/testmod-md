@@ -1,0 +1,72 @@
+name: Helios
+description: A test helicopter
+health: 120
+targetAir: true
+targetGround: true
+type: flying
+flying: true
+lowAltitude: true
+faceTarget: true
+groundLayer: 30
+shadowElevation: 0.1
+drag: 0.01
+speed: 1.5
+rotateSpeed: 1.5
+accel: 0.05
+hitSize: 1.5
+databaseTag: Flying
+itemCapacity: 10
+loopSound: loopDifferential
+loopSoundVolume: 0.8
+/* ALL credits go to the exoprosopa 
+team for these rotors. without 
+them this is impossible */
+weapons: [
+    {
+        name: helios-rotor
+        reload: 20
+        x: 0
+        y: 0
+        shootX: 0
+        shootY: 0
+        recoil: 0
+        shootSound: none
+        ejectEffect: none
+        alwaysShooting: true
+        controllable: false
+        aiControllable: false
+        autoTarget: false
+        predictTarget: false
+        useAttackRange: false
+        alternate: false
+        showStatSprite: false
+        display: false
+        top: true
+        mirror: false
+        rotate: false
+        bullet: {
+          splashDamage: 15
+          splashDamageRadius: 44
+          pierceBuilding: true
+          hitEffect: none
+          despawnEffect: none
+          smokeEffect: none
+          hittable: false
+          knockback: 1.5
+          lifetime: 1
+          damage: 10
+          }
+        parts: [
+          {
+            x: 0
+            y: 0
+            moveRot: -500
+            type: regionPart
+            progress: reload
+            outline: false
+            suffix: -blur
+            layer: 116
+          }
+       ]
+    }
+]
