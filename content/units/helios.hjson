@@ -1,6 +1,6 @@
 name: Helios
 description: A test helicopter
-health: 120
+health: 150
 targetAir: true
 targetGround: true
 type: flying
@@ -10,11 +10,12 @@ faceTarget: true
 groundLayer: 30
 shadowElevation: 0.1
 drag: 0.01
-speed: 1.5
-rotateSpeed: 1.5
+speed: 3
+rotateSpeed: 2
 accel: 0.05
-hitSize: 1.5
-databaseTag: Flying
+engineSize: 0
+hitSize: 16
+databaseTag: Air
 itemCapacity: 10
 loopSound: loopDifferential
 loopSoundVolume: 0.8
@@ -45,6 +46,7 @@ weapons: [
         mirror: false
         rotate: false
         bullet: {
+          shootEffect: none
           splashDamage: 15
           splashDamageRadius: 44
           pierceBuilding: true
